@@ -58,7 +58,7 @@ group :development do
   gem "web-console"
 end
 
-gem "mini_racer", "~> 0.19.2"
+gem "mini_racer", "~> 0.20.0"
 gem "stripe", "~> 18.3"
 gem "devise", "~> 5.0"
 gem "kaminari", "~> 1.2"
