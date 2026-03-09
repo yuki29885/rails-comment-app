@@ -59,7 +59,7 @@ group :development do
 end
 
 gem "mini_racer", "~> 0.19.2"
-gem "stripe", "~> 18.3"
+gem "stripe", "~> 18.4"
 gem "devise", "~> 5.0"
 gem "kaminari", "~> 1.2"
 gem "rack-cors", "~> 3.0"
